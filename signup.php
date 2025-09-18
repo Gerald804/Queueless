@@ -22,7 +22,7 @@
         <div class="credentials-SignUp">
            <div class="form-cred" id = "cust0.SignUp" style = "display:none;">
             <h1 id="Title"> Sign Up</h1>
-                <form method="post" action="registercustomer.php">
+                <form method="post" action="register.php">
                     
                 <div class="Input-cred">
 
@@ -34,12 +34,12 @@
 
                     <div class = "Input-credentials">
                         <i class="fa-solid fa-envelope"></i>
-                        <input name="Email_C" type="email"  placeholder="Email" required >
+                        <input name="email" type="email"  placeholder="Email" required >
                         <div class = "error"></div>
                       </div> 
                     <div class = "Input-credentials">
                     <i class="fa-solid fa-house"></i>
-                     <input  name="AreaOfResidence_C" type="text"  placeholder="Area of residence"required>
+                     <input  name="AreaOfResidence_C" type="text"  placeholder="County of "required>
                      <div class = "error"></div>
                    </div>
                    <div class = "Input-credentials">
@@ -72,7 +72,7 @@
        <div class="credentials-SignIn" >
         <div class="form-cred" id = "cust0.SignIn">
          <h1 id="Title"> Sign In</h1>
-             <form  method="post" action="registercustomer.php">
+             <form  method="post" action="register.php">
                 
             <div class="Input-cred"> 
 
