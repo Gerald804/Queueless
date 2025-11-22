@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "laravel-echo": "^2.2.4",
+    "pusher-js": "^8.4.0"
+  },
+  "name": "queueless",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "devDependencies": {
+    "laravel-vite-plugin": "^2.0.1",
+    "vite": "^7.1.7"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "vite build",
+    "development": "mix",
+    "watch": "mix watch",
+   "prod": "npm run production",
+    "production": "mix --production"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

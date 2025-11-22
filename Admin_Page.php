@@ -8,13 +8,13 @@ include("connect.php");
     <head>
         <meta charset="UTF-8">
         <meta http-equiv="X-UA-Compatible" content ="IE=edge">
-        <title>Garbage collection System</title>
+        <title>Queueless</title>
         <link rel = "stylesheet" href="style.css">
         <link rel="stylesheet" href="path/to/font-awesome/css/font-awesome.min.css">
     </head>
     <body>
        <section id ="header">
-         <a href="#">SKYBALON</a>
+         <a href="#">Queueless</a>
          <div>
          <ul id="navbar">
                 <li><a href ="Home.php">Home</a></li>

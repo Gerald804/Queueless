@@ -1,10 +1,22 @@
 const SignUpbtn = document.getElementById('signupButton')
 const SignInbtn = document.getElementById('signinButton')
-const signUpform = document.getElementById('cust0.SignUp')
-const signInform = document.getElementById('cust0.SignIn')
-const SignUpform = document.getElementById('service.SignUp')
-const SignInform = document.getElementById('service.SignIn')
+const signinForm = document.getElementById('signinForm');
+const signupForm = document.getElementById('signupForm');
+const showSignup = document.getElementById('showSignup');
+const showSignin = document.getElementById('showSignin');
 
+
+showSignup.addEventListener('click', () => {
+            signinForm.classList.remove('active');
+            signupForm.classList.add('active');
+        });
+
+        // Show signin form
+        showSignin.addEventListener('click', () => {
+            signupForm.classList.remove('active');
+            signinForm.classList.add('active');
+        });
+        
 SignUpbtn.addEventListener('click', function(){
     signInform.style.display = "none";  
     signUpform.style.display = "block";

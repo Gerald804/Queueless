@@ -1,31 +1,28 @@
 <?php
+// Database connection
+$host = "localhost";
+$user = "root";
+$pass = "";
+$db   = "queueless"; // change to your DB name
 
-$host="localhost";
-$user="root";
-$pass="";
-$db="queueless";
-$conn= new mysqli($host,$user,$pass,$db);
-if($conn->connect_error){
-
-    echo "Connection failed" ;
+try {
+    $pdo = new PDO("mysql:host=$host;dbname=$db;charset=utf8", $user, $pass);
+    $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
+} catch (PDOException $e) {
+    die("DB Connection Failed: " . $e->getMessage());
 }
 
-    define('DBINFO','mysql:host=localhost;dbname=queueless');
-    define('DBUSER','root');
-    define('DBPASS','');
+// Helper to fetch rows
+function fetchAll($sql, $params = []) {
+    global $pdo;
+    $stmt = $pdo->prepare($sql);
+    $stmt->execute($params);
+    return $stmt->fetchAll(PDO::FETCH_ASSOC);
+}
 
-    function performQuery($query){
-        $con = new PDO(DBINFO,DBUSER,DBPASS);
-        $stmt = $con->prepare($query);
-        if($stmt->execute()){
-            return true;
-        }else{
-            return false;
-        }
-    }
-
-    function fetchAll($query){
-        $con = new PDO(DBINFO, DBUSER, DBPASS);
-        $stmt = $con->query($query);
-        return $stmt->fetchAll();
-    }
+// Helper to execute insert/update/delete
+function performQuery($sql, $params = []) {
+    global $pdo;
+    $stmt = $pdo->prepare($sql);
+    return $stmt->execute($params);
+}
